@@ -71,7 +71,7 @@ const About = () => {
 
             {/* CTA after about */}
             <a
-              href="https://wa.me/5513997761597000000"
+              href="https://wa.me/5516988310105"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-6 py-3 rounded-xl font-heading font-bold text-sm hover:opacity-90 transition-opacity"

@@ -50,7 +50,7 @@ const Navbar = () => {
             </a>
           ))}
           <a
-            href="https://wa.me/5513997761597000000"
+            href="https://wa.me/5516988310105"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-5 py-2.5 rounded-xl font-semibold text-sm hover:opacity-90 transition-opacity"
@@ -89,7 +89,7 @@ const Navbar = () => {
                 </a>
               ))}
               <a
-                href="https://wa.me/5513997761597000000"
+                href="https://wa.me/5516988310105"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 bg-primary text-primary-foreground px-5 py-3 rounded-xl font-semibold text-sm mt-2"

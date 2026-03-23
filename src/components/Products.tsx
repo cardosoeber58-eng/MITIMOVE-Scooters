@@ -158,7 +158,7 @@ const Products = () => {
 
                   <div className="mt-auto flex flex-col gap-2">
                     <a
-                      href="https://wa.me/5513997761597000000"
+                      href="https://wa.me/5516988310105"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex items-center justify-center gap-2 bg-primary text-primary-foreground font-heading font-bold text-sm px-6 py-3 rounded-xl hover:opacity-90 transition-opacity"
@@ -181,7 +181,7 @@ const Products = () => {
         >
           <p className="text-muted-foreground mb-4">Não encontrou o modelo ideal?</p>
           <a
-            href="https://wa.me/5513997761597000000"
+            href="https://wa.me/5516988310105"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-8 py-4 rounded-xl font-heading font-bold hover:opacity-90 transition-opacity"

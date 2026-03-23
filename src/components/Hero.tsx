@@ -80,7 +80,7 @@ const Hero = () => {
               Solicitar Orçamento
             </a>
             <a
-              href="https://wa.me/5513997761597000000"
+              href="https://wa.me/5516988310105"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-3 bg-primary-foreground/10 backdrop-blur-sm border border-primary-foreground/25 text-primary-foreground px-8 py-4 rounded-xl font-heading font-bold text-base md:text-lg hover:bg-primary-foreground/20 transition-colors"
